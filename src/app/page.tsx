@@ -1,5 +1,5 @@
-import Image from "next/image";
-import HeroSection from "../../components/HeroSection"; // Corrected path for HeroSection
+// import Image from "next/image";
+// import HeroSection from "../../components/HeroSection"; 
 import AboutMe from "../../components/AboutMe";
 import SkillSet from "../../components/SkillSet";
 
